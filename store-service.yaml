@@ -1,0 +1,13 @@
+cat <<EOF > store-service.yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: store-service
+spec:
+  selector:
+    app: store
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+EOF

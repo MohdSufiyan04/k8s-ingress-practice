@@ -1,0 +1,14 @@
+cat <<EOF > cart-service.yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: cart-service
+spec:
+  selector:
+    app: cart
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+
+EOF
